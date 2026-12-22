@@ -1,4 +1,4 @@
-# Website for lineage 2 OFF servers
+. # Website for lineage 2 OFF servers
 
 currently only account registration, login and password reset is available, with basic information on user dashbooard like: account info, epic owners list, topclans and more.
 
